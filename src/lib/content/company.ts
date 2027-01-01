@@ -7,11 +7,11 @@ export const company = {
   name: "Tachyon IFSC",
   legalName: "Tachyon IFSC", // TODO: confirm the registered legal entity name for the rebrand
   shortName: "Tachyon IFSC",
-  tagline: "A steadier way to invest",
+  tagline: "Quantitative trading, by written rules",
   // TODO: the current site says both "since 2015" (copy) and "Presence since
   // 2013" (stat counter). 2015 is used here — confirm and fix in one place.
   founded: 2015,
-  focus: "investing by defined rules, across markets",
+  focus: "proprietary quantitative trading from GIFT City",
 };
 
 export const navLinks = [
@@ -20,8 +20,6 @@ export const navLinks = [
   { href: "/about", label: "Who We Are" },
   { href: "/insights", label: "Insights" },
 ];
-
-export const joinLink = { href: "/join", label: "Join Us" };
 
 export const legalLinks = [
   { href: "/disclaimer", label: "Disclaimer" },
@@ -45,5 +43,5 @@ export const contact = {
 
 export const riskAlert = {
   title: "Before you continue",
-  body: "Investing can lose money, and it is not right for everyone. Past results do not promise future results. Nothing on this website is personal investment advice or an offer to manage your money.",
+  body: "Trading can lose money, and it is not right for everyone. Past results do not promise future results. Nothing on this website is personal trading advice or an offer to manage your money.",
 };

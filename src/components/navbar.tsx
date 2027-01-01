@@ -2,7 +2,7 @@ import { Link, useLocation } from "react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { navLinks, joinLink, company } from "@/lib/content/company";
+import { navLinks, company } from "@/lib/content/company";
 import { Container } from "@/components/container";
 
 export function Navbar() {
@@ -36,13 +36,6 @@ export function Navbar() {
               </Link>
             );
           })}
-          <Link
-            to={joinLink.href}
-            aria-current={pathname === joinLink.href ? "page" : undefined}
-            className="rounded-xl bg-accent px-3 py-2 text-sm font-medium text-white"
-          >
-            {joinLink.label}
-          </Link>
         </nav>
 
         <button
@@ -79,14 +72,6 @@ export function Navbar() {
                 </Link>
               );
             })}
-            <Link
-              to={joinLink.href}
-              onClick={() => setOpen(false)}
-              aria-current={pathname === joinLink.href ? "page" : undefined}
-              className="mt-1 rounded-xl bg-accent px-3 py-2.5 text-center text-sm font-medium text-white"
-            >
-              {joinLink.label}
-            </Link>
           </Container>
         </nav>
       ) : null}

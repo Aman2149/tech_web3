@@ -8,7 +8,7 @@ import { home } from "@/lib/content/pages";
 import { usePageMeta } from "@/hooks/use-page-meta";
 
 export default function HomePage() {
-  usePageMeta(undefined, home.metaDescription);
+  usePageMeta("Quantitative trading from GIFT City", home.metaDescription);
   return (
     <>
       <OrganizationJsonLd />

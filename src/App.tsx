@@ -4,7 +4,6 @@ import HomePage from "@/pages/home";
 import AboutPage from "@/pages/about";
 import ApproachPage from "@/pages/approach";
 import InsightsPage from "@/pages/insights";
-import JoinPage from "@/pages/join";
 import ContactPage from "@/pages/contact";
 import DisclaimerPage from "@/pages/disclaimer";
 import DisclosurePage from "@/pages/disclosure";
@@ -20,7 +19,7 @@ export default function App() {
         <Route path="about" element={<AboutPage />} />
         <Route path="approach" element={<ApproachPage />} />
         <Route path="insights" element={<InsightsPage />} />
-        <Route path="join" element={<JoinPage />} />
+        <Route path="join" element={<Navigate to="/" replace />} />
         <Route path="contact" element={<ContactPage />} />
         <Route path="disclaimer" element={<DisclaimerPage />} />
         <Route path="disclosure" element={<DisclosurePage />} />

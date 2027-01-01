@@ -63,7 +63,7 @@ export function ValueCircle({ values }: { values: Value[] }) {
         >
           <div
             role="tablist"
-            aria-label="Investment approach"
+            aria-label="Trading approach"
             className="flex flex-row gap-2 overflow-x-auto lg:flex-col lg:gap-1"
           >
             {values.map((v, i) => (

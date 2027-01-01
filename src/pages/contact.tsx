@@ -7,15 +7,15 @@ import { usePageMeta } from "@/hooks/use-page-meta";
 
 export default function ContactPage() {
   usePageMeta(
-    "Tell us what you need",
-    "Contact Tachyon IFSC. Tell us the goal for the capital and the loss you will not accept. We reply within one working day.",
+    "Contact Tachyon IFSC",
+    "Contact Tachyon IFSC in GIFT City. Send a message to the firm. We reply within one working day.",
   );
   return (
     <>
       <PageHero
         eyebrow="Contact"
-        title="Tell us what you need"
-        description={`Share the goal for the capital and the loss you will not accept. ${contact.responseTime}`}
+        title="Contact Tachyon IFSC"
+        description={`Send a message to the firm. ${contact.responseTime}`}
       />
 
       <Container className="grid gap-6 py-8 lg:grid-cols-[1.2fr_1fr]">

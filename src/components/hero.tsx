@@ -54,7 +54,7 @@ export function Hero() {
           </div>
 
           <div className="[grid-area:cta]">
-            <CtaLink href="/approach">See how we invest</CtaLink>
+            <CtaLink href="/approach">See how we trade</CtaLink>
           </div>
         </div>
       </Container>

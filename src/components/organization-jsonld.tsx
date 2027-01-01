@@ -12,10 +12,16 @@ export function OrganizationJsonLd() {
     foundingDate: String(company.founded),
     slogan: company.tagline,
     description:
-      "Tachyon IFSC invests by rules that are written in advance and stay the same. Capital protection comes before chasing a bigger gain.",
+      "Tachyon IFSC is a proprietary quantitative trading firm in GIFT City. We trade at low and medium frequency, by rules written before the trade, in international markets.",
     email: contact.email,
     telephone: contact.phone,
-    areaServed: "IN",
+    areaServed: ["IN", "International"],
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "GIFT City",
+      addressRegion: "Gujarat",
+      addressCountry: "IN",
+    },
   };
 
   return (

@@ -6,12 +6,12 @@ import { approach, home } from "@/lib/content/pages";
 import { usePageMeta } from "@/hooks/use-page-meta";
 
 export default function ApproachPage() {
-  usePageMeta("How we invest", approach.metaDescription);
+  usePageMeta("How we trade", approach.metaDescription);
   return (
     <>
       <PageHero
         eyebrow="Our approach"
-        title="How we invest"
+        title="How we trade"
         description={approach.intro}
       />
 
@@ -30,7 +30,7 @@ export default function ApproachPage() {
         <Container>
           <SectionHeading
             eyebrow="The rules"
-            title="What we follow with every investment"
+            title="What we follow with every trade"
             description={approach.philosophy}
           />
           <ol className="mt-5 grid gap-4 sm:grid-cols-2">

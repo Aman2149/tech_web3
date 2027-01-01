@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { Container } from "@/components/container";
-import { company, navLinks, joinLink, legalLinks, socialLinks, contact } from "@/lib/content/company";
+import { company, navLinks, legalLinks, socialLinks, contact } from "@/lib/content/company";
 
 // Computed once at load, not per render (keeps the component pure).
 const YEAR = new Date().getFullYear();
@@ -17,7 +17,7 @@ export function Footer() {
             <span className="font-serif text-lg text-foreground">{company.name}</span>
           </div>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-            A steadier way to invest, in the market since {company.founded}.
+            Quantitative trading from GIFT City, in the market since {company.founded}.
           </p>
           {socials.length > 0 ? (
             <ul className="mt-4 flex gap-4">
@@ -42,7 +42,7 @@ export function Footer() {
             Explore
           </h3>
           <ul className="mt-4 space-y-2">
-            {[...navLinks, joinLink].map((l) => (
+            {navLinks.map((l) => (
               <li key={l.href}>
                 <Link to={l.href} className="text-sm text-muted-foreground hover:underline">
                   {l.label}
@@ -92,7 +92,7 @@ export function Footer() {
             © {YEAR} {company.legalName}. All rights reserved.
           </p>
           <p className="max-w-xl sm:text-right">
-            Investing can lose money. Past results do not promise future results.
+            Trading can lose money. Past results do not promise future results.
           </p>
         </Container>
       </div>

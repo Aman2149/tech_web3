@@ -11,10 +11,10 @@ export function ConnectCta() {
             Next step
           </p>
           <h2 className="mt-2 font-serif text-2xl text-foreground">
-            Want to know if this fits you?
+            Questions about the firm?
           </h2>
           <p className="mt-2 max-w-md text-sm leading-relaxed text-body-text">
-            Tell us the goal for the money and the loss you will not accept. {contact.responseTime}
+            Write to Tachyon IFSC. {contact.responseTime}
           </p>
         </div>
         <CtaLink href="/contact">Contact us</CtaLink>

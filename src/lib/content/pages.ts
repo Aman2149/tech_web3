@@ -1,17 +1,16 @@
-// Page copy. Facts are Tachyon's own (from cstrades.in); the voice is
-// deliberately institutional — short, declarative, understated.
+// Page copy. Facts are Tachyon's own; the voice is institutional.
 
 export const home = {
   metaDescription:
-    "Tachyon IFSC invests by rules that are written in advance and stay the same. Capital protection comes before chasing a bigger gain.",
+    "Tachyon IFSC is a proprietary quantitative trading firm in GIFT City. We trade at low and medium frequency, by rules written before the trade, in international markets.",
   heroSubhead:
-    "We research markets and write the rules before any money is put to work. Those rules stay the same. Protecting capital comes before chasing a bigger gain. The same rules are used across markets.",
+    "Tachyon IFSC is a proprietary quantitative trading firm in GIFT City, with a presence in international markets. We trade at low and medium frequency. The rules are written before the trade, the loss limit is written first, and capital protection comes before a bigger gain. The same rules are used across markets.",
   pillars: [
     {
       name: "Foundation",
       summary: "Rules from ten years of research.",
       description:
-        "More than ten years of market research, written into rules for what to invest in, and when. The rules stay the same.",
+        "More than ten years of market research, written into rules for what to trade, and when. The rules stay the same.",
     },
     {
       name: "Security",
@@ -21,14 +20,14 @@ export const home = {
     },
     {
       name: "Benefits",
-      summary: "Loss limit set before you invest.",
+      summary: "Loss limit set before the trade.",
       description:
-        "The loss limit is set before the investment. You can see what was done, and the rules do not change afterwards.",
+        "The loss limit is set before the trade. You can see what was done, and the rules do not change afterwards.",
     },
   ],
   stats: [
     { value: "2015", label: "In the market since" },
-    { value: "10+", label: "Years investing by these rules" },
+    { value: "10+", label: "Years trading by these rules" },
     { value: "2", label: "Major market falls we stayed through" },
   ],
   values: [
@@ -40,31 +39,31 @@ export const home = {
     {
       name: "Constant rules",
       description:
-        "The rules are written before the investment. They stay the same on a quiet day and on a rough one.",
+        "The rules are written before the trade. They stay the same on a quiet day and on a rough one.",
     },
     {
       name: "Transparency",
       description:
-        "You can read the rules, the loss limits, and the reports in plain language.",
+        "The rules, the loss limits, and the reports can be read in plain language.",
     },
     {
       name: "Risk Management",
       description:
-        "Every investment has a loss we have already accepted. The size of that loss is written down first.",
+        "Every trade has a loss we have already accepted. The size of that loss is written down first.",
     },
   ],
 };
 
 export const about = {
   metaDescription:
-    "Meet the Tachyon IFSC team. The firm invests by rules that are written in advance and stay the same, with capital protection first.",
+    "Meet the Tachyon IFSC team. A proprietary quantitative trading firm in GIFT City, trading by rules that stay the same, with capital protection first.",
   intro:
-    "Tachyon IFSC invests by written rules. We study markets, and how people behave under stress, and we keep those rules the same. The job is to manage risk. The market decides the reward.",
+    "Tachyon IFSC is a proprietary quantitative trading firm in GIFT City. We trade at low and medium frequency, in international markets, by written rules. We study markets, and how people behave under stress, and we keep those rules the same. The job is to manage risk. The market decides the reward.",
   pillars: [
     {
       name: "A long record",
       description:
-        "We have been in the market since 2015. The same method is used across markets.",
+        "We have been in the market since 2015. The same method is used across markets, from GIFT City.",
     },
     {
       name: "Risk first",
@@ -82,7 +81,13 @@ export const about = {
       name: "Shakti Singh",
       role: "Founder and Head of Research",
       credentials: "IIT BHU · 10+ years in markets",
-      bio: "After IIT BHU and a corporate career, Shakti wanted to understand why people break their own rules. He studied that problem, learned to measure it, and built the firm's approach on top of it. He has invested his own and his family's capital for more than ten years.",
+      bio: "After IIT BHU and a corporate career, Shakti wanted to understand why people break their own rules. He studied that problem, learned to measure it, and built the firm's approach on top of it. He has traded his own and his family's capital for more than ten years.",
+    },
+    {
+      name: "Radha Mittal",
+      role: "Co-Founder · Head of Technology and Development",
+      credentials: "IIT (ISM) Dhanbad · Data Science",
+      bio: "Radha Mittal is Co-Founder and Head of Technology and Development at Tachyon IFSC. She has three years of experience as head of development for trading pipelines.",
     },
     {
       name: "Shilpi Verma",
@@ -90,30 +95,39 @@ export const about = {
       credentials: "Master's in Economics · 10+ years in technology and service",
       bio: "Shilpi worked at Disney and AT&T, then ran her own real-estate business in Florida. Back in India, she uses that economics and service experience in how Tachyon IFSC designs its approach.",
     },
-    {
-      name: "Radha Mittal",
-      role: "Co-Founder · Research",
-      credentials: "IIT (ISM) Dhanbad · data science",
-      bio: "Radha trained in data science at IIT (ISM) Dhanbad and at American Express. She leads research at Tachyon IFSC.",
-    },
   ],
 };
 
 export const approach = {
   metaDescription:
-    "How Tachyon IFSC invests: test the idea on history, write the loss limit first, and keep the same rules across markets.",
+    "How Tachyon IFSC trades: core engineering, quantitative trading, in-house execution, and backtesting, with the loss limit written first.",
   intro:
-    "We study markets, write the rules before we invest, and keep those rules the same. The same rules are used across markets. We judge the work on two questions: did we protect capital, and did we follow the plan?",
+    "We use core engineering and quantitative trading. Strategies are tested on our backtesting infrastructure, then traded with in-house trade execution strategies at low and medium frequency. The rules are written before we trade, and those rules stay the same across markets. We judge the work on two questions: did we protect capital, and did we follow the plan?",
   pillars: [
     {
-      name: "Data",
+      name: "Core engineering",
       description:
-        "Every approach is tested on more than ten years of history, including two major market falls, before real money is invested.",
+        "The trading process is built in-house, from the research tools to the systems that carry out the trade.",
+    },
+    {
+      name: "Quantitative trading",
+      description:
+        "Decisions follow rules written from research. The rules stay the same on a quiet day and on a rough one.",
+    },
+    {
+      name: "Backtesting",
+      description:
+        "Every approach is tested on our backtesting infrastructure, on more than ten years of history, including two major market falls, before real money is traded.",
+    },
+    {
+      name: "Trade execution",
+      description:
+        "Trades are carried out with in-house trade execution strategies, at low and medium frequency.",
     },
     {
       name: "Discipline",
       description:
-        "The rules stay the same on a quiet day and on a rough one. They do not change because a day feels frightening or exciting.",
+        "The rules do not change because a day feels frightening or exciting. The loss limit is written first.",
     },
     {
       name: "Research",
@@ -126,63 +140,34 @@ export const approach = {
 };
 
 // Existing articles still live on the old site; titles only here.
-// TODO: migrate the article bodies (they're Tachyon's own content) into
-// MDX or the CMS, then point these at internal /insights/[slug] routes.
-// Placeholder copy until the real onboarding wording is written.
-export const join = {
+export const insightsIntro = {
   metaDescription:
-    "How to become a Tachyon IFSC partner: a first call, a fit check, written loss limits, account setup, then investing starts. Nothing is invested before the rules are agreed.",
-  intro:
-    "Becoming a partner takes a few clear steps. We do not invest until you and we have agreed the goal, the loss you will not accept, and the paperwork.",
-  steps: [
-    {
-      name: "First conversation",
-      description:
-        "A call to hear what the money is for, how long it can stay invested, and what size of loss is unacceptable.",
-    },
-    {
-      name: "Are we a fit",
-      description:
-        "We look at your experience, your goal, and how much loss you can bear. If the strategy is a poor fit, we say so and stop.",
-    },
-    {
-      name: "Agree the rules",
-      description:
-        "Together we write the markets, the position size, the maximum loss, and how often you want an update.",
-    },
-    {
-      name: "Set up the account",
-      description:
-        "Identity checks, agreements, and linking the account. This step takes the longest, and it is not skipped.",
-    },
-    {
-      name: "Start investing",
-      description:
-        "Investing starts only after you confirm the rules in writing. The first report follows the opening period.",
-    },
-  ],
+    "Short articles from Tachyon IFSC on trading risk, the difference between a plan and a gamble, and how written rules try to limit losses.",
+  title: "Read this before you decide",
+  description:
+    "Short pieces on risk, the difference between a plan and a gamble, and how we try to limit losses.",
 };
 
 export const whyUs = {
   eyebrow: "Why us",
   title: "Why us",
   description:
-    "Our own money is invested the same way, in markets beyond India, with risk management ahead of the chase for a bigger gain.",
+    "Proprietary quantitative trading from GIFT City, in international markets, with risk management ahead of the chase for a bigger gain.",
   reasons: [
     {
-      name: "Our own money is invested",
+      name: "Our own money is traded",
       description:
-        "We commit our own capital under the same rules we use for partners. The result matters to us in the same way it matters to you.",
+        "We trade our own capital under the same written rules. The result matters to the firm in the same way the risk does.",
     },
     {
       name: "Markets beyond India",
       description:
-        "The same rules can be used in international markets, so the investment is not tied to one country.",
+        "The same rules can be used in international markets, so the trading is not tied to one country.",
     },
     {
       name: "Rules tested on history",
       description:
-        "Every rule is checked against years of past markets before money is invested. Once the rules are set, they stay the same.",
+        "Every rule is checked on our backtesting infrastructure, against years of past markets, before money is traded. Once the rules are set, they stay the same.",
     },
     {
       name: "Ten years without income tax",
@@ -197,17 +182,9 @@ export const whyUs = {
     {
       name: "Risk management comes first",
       description:
-        "Capital protection is the aim. Risk is handled before a bigger gain is considered, and the loss is set before money is invested.",
+        "Capital protection is the aim. Risk is handled before a bigger gain is considered, and the loss is set before money is traded.",
     },
   ],
-};
-
-export const insightsIntro = {
-  metaDescription:
-    "Short articles from Tachyon IFSC on investment risk, the difference between a plan and a gamble, and how written rules try to limit losses.",
-  title: "Read this before you decide",
-  description:
-    "Short pieces on risk, the difference between a plan and a gamble, and how we try to limit losses.",
 };
 
 export const insights = [

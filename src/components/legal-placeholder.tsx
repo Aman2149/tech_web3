@@ -10,7 +10,7 @@ export function LegalPagePlaceholder({ title, summary }: { title: string; summar
           <p className="text-sm font-semibold text-foreground">Awaiting legal review</p>
           <p className="mt-2 text-sm leading-relaxed text-body-text">
             The full text of this page has not been written yet. It should be drafted or
-            reviewed by counsel familiar with SEBI rules for investment before
+            reviewed by counsel familiar with SEBI rules before
             publication — do not publish placeholder legal wording.
           </p>
         </div>
